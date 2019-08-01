@@ -50,7 +50,8 @@ How you decide to manage the library(s) within KiCad is open to debate, but the 
 
     D. Click on the **Add existing library to table** button: 
 
-    ![image](https://user-images.githubusercontent.com/33766926/62299445-96a4db00-b43a-11e9-8612-485c673360f7.png) 
+    ![image](https://user-images.githubusercontent.com/33766926/62304262-3e260b80-b443-11e9-97af-ea587139e999.png)
+
 
     E. Navigate to the directory where you cloned the Digi-Key KiCad Library 
 
